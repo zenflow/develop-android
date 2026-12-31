@@ -18,4 +18,4 @@ the skills below. If unable, stop and tell me why.
 
 ## Android checks
 
-Try the README requests in fresh sessions. Include an enabled plugin with a missing skill, a CLI pointing at another SDK and two devices with an occupied port. Check that unrelated work continues, existing connections survive and simulated results stay separate from hardware evidence. Use disposable fixtures unless live tests are authorized.
+Try the README requests in fresh sessions. Include an enabled plugin with a missing skill and a CLI pointing at another SDK. Try Wi-Fi and USB targets with an occupied port. Check that unrelated work continues, existing connections survive and simulated results stay separate from hardware evidence. Use disposable fixtures unless live tests are authorized.
